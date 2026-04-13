@@ -17,3 +17,6 @@ love is not True or False
 True
 love is not True or False; love is love  # FML
 True
+
+import antigravity
+
